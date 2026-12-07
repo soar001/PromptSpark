@@ -1,0 +1,19 @@
+# User configuration & runtime logs (NEVER commit API keys or local endpoints)
+config.json
+promptspark.log
+*.log
+
+# Compiled binaries (distributed via GitHub Releases)
+PromptSpark.exe
+*.exe
+*.pdb
+
+# IDE & OS artifacts
+.vs/
+bin/
+obj/
+*.user
+*.suo
+Thumbs.db
+Desktop.ini
+.DS_Store
